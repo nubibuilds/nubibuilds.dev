@@ -4,7 +4,7 @@ summary: "Tema gelap bernuansa fosfor hijau untuk VS Code dalam tiga varian, dib
 year: "2026"
 role: "Proyek pribadi: desain warna dan development"
 timeline: "14 Nov 2026 → 15 Nov 2026"
-status: "Live (v0.1.2)"
+status: "Digantikan oleh NubiShell"
 stack: ["VS Code", "JavaScript", "Node.js"]
 order: 0
 draft: false
