@@ -4,7 +4,7 @@ summary: "A green-phosphor dark theme for VS Code in three variants, built from 
 year: "2026"
 role: "Personal project: colour design and development"
 timeline: "14 Nov 2026 → 15 Nov 2026"
-status: "Live (v0.1.2)"
+status: "Replaced by NubiShell"
 stack: ["VS Code", "JavaScript", "Node.js"]
 order: 0
 draft: false
