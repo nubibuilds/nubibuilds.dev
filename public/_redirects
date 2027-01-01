@@ -1,0 +1,7 @@
+# Old addresses, redirected by Cloudflare (Workers static assets). One rule per line: from, to, status.
+
+# The NubiBuilds Dark case study was replaced by NubiShell.
+/work/nubibuilds-dark-vscode-theme /work/nubishell-vscode-theme/ 301
+/work/nubibuilds-dark-vscode-theme/ /work/nubishell-vscode-theme/ 301
+/id/work/nubibuilds-dark-vscode-theme /id/work/nubishell-vscode-theme/ 301
+/id/work/nubibuilds-dark-vscode-theme/ /id/work/nubishell-vscode-theme/ 301
