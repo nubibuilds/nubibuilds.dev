@@ -48,7 +48,7 @@ gallery:
 
 ## Masalah
 
-Pada November saya merilis [NubiBuilds Dark](/id/work/nubibuilds-dark-vscode-theme/), tema VS Code yang memakai palet situs ini. Secara angka tema itu beres: setiap pasangan warna diperiksa skrip dan semuanya lolos. Setelah dipakai, muncul dua masalah yang tidak ditangkap skrip mana pun.
+Pada November saya merilis NubiBuilds Dark, tema VS Code yang memakai palet situs ini. Secara angka tema itu beres: setiap pasangan warna diperiksa skrip dan semuanya lolos. Setelah dipakai, muncul dua masalah yang tidak ditangkap skrip mana pun.
 
 Pertama, **terlalu terang untuk sesi panjang**. Teks utamanya mencapai 13,5:1 terhadap latar, tiga kali batas minimum WCAG AA. String memakai hijau aksen yang sama terangnya, padahal string ada di mana-mana. Pemeriksaan saya hanya punya batas bawah, jadi tidak ada yang memberi tahu ketika kontrasnya berlebihan.
 

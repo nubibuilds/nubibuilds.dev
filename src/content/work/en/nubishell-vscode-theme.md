@@ -48,7 +48,7 @@ gallery:
 
 ## Problem
 
-In November I released [NubiBuilds Dark](/work/nubibuilds-dark-vscode-theme/), a VS Code theme that uses this site's palette. On paper it was finished: a script checked every colour pair, and every pair passed. Using it brought up two problems that no script had caught.
+In November I released NubiBuilds Dark, a VS Code theme that uses this site's palette. On paper it was finished: a script checked every colour pair, and every pair passed. Using it brought up two problems that no script had caught.
 
 First, it was **too bright for long sessions**. Body text sat at 13.5:1 against the background, three times the WCAG AA minimum. Strings used the equally bright accent green, and strings are everywhere. My checks only had a lower limit, so nothing told me when there was too much contrast.
 
